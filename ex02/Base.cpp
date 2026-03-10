@@ -56,7 +56,7 @@ void identify(Base& p)
             }
             catch(const std::exception& e)
             {
-                std::cerr << "Given reference doesn't match any know types" << std::endl;
+                std::cout << "Given reference doesn't match any know types" << std::endl;
             }
             
         }

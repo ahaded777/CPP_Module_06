@@ -1,6 +1,10 @@
 #include "ScalarConverter.hpp"
 
-Type getType(const std::string &str)
+ScalarConverter::ScalarConverter()
+{
+}
+
+Type ScalarConverter::getType(const std::string &str)
 {
     int i;
     int dot;
@@ -36,7 +40,7 @@ Type getType(const std::string &str)
     return (INT);
 }
 
-void printConverted(double value)
+void ScalarConverter::printConverted(double value)
 {
     if (std::isnan(value) || value < 0 || value > 127)
         std::cout << "char: impossible" << std::endl;
@@ -69,4 +73,8 @@ void ScalarConverter::convert(const std::string &literal)
     else
         value = std::atof(literal.c_str());
     printConverted(value);
+}
+
+ScalarConverter::~ScalarConverter()
+{
 }

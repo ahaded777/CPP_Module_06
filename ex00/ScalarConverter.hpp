@@ -22,6 +22,11 @@ enum Type
 
 class ScalarConverter
 {
+    private:
+        ScalarConverter();
+        static Type getType(const std::string &str);
+        static void printConverted(double value);
+        ~ScalarConverter();
     public:
         static void convert(const std::string &literal);
 };
