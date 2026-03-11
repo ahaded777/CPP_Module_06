@@ -13,9 +13,9 @@ Type ScalarConverter::getType(const std::string &str)
     dot = 0;
     if (str.empty())
         return (INVALID_TYPE);
-    if (str == "nan" || str == "+inf" || str == "-inf")
+    if (str == "nan" || str == "inf" || str == "+inf" || str == "-inf")
         return (DOUBLE);
-    if (str == "nanf" || str == "+inff" || str == "-inff")
+    if (str == "nanf" || str == "inff" || str == "+inff" || str == "-inff")
         return (FLOAT);
     if (str.length() == 1 && !std::isdigit(str[0]))
         return (CHAR);
@@ -77,4 +77,5 @@ void ScalarConverter::convert(const std::string &literal)
 
 ScalarConverter::~ScalarConverter()
 {
+
 }
